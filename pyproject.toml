@@ -1,0 +1,16 @@
+[project]
+name = "npl-2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.129.0",
+    "httpx>=0.28.1",
+    "nltk>=3.9.2",
+    "pymupdf>=1.27.1",
+    "pymupdf4llm>=0.2.9",
+    "pytest>=9.0.2",
+    "python-multipart>=0.0.22",
+    "uvicorn>=0.40.0",
+]
